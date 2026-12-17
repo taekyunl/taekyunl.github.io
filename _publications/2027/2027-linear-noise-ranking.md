@@ -11,8 +11,8 @@ show_mobile_cover: true
 abstract: >-
   We introduce Linear Noise Ranking and show how reward curvature shapes the one-step score gap between candidate selection and mean-shift guidance.
 authors:
-- Seobin Park
-- Taekyun Lee
+- Seobin Park*
+- Taekyun Lee*
 - Shreshth Saini
 - Alan C. Bovik
 links:
