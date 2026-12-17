@@ -7,7 +7,7 @@ pub:            "ICLR"
 pub_date:       "2027"
 venue_year:     "2027"
 topic:          "Artificial Intelligence"
-show_summary:   true
+show_mobile_cover: true
 abstract: >-
   We introduce Linear Noise Ranking and show how reward curvature shapes the one-step score gap between candidate selection and mean-shift guidance.
 authors:

@@ -7,7 +7,7 @@ pub:            "ICLR"
 pub_date:       "2027"
 venue_year:     "2027"
 topic:          "Artificial Intelligence"
-show_summary:   true
+show_mobile_cover: true
 abstract: >-
   We introduce TeamGym, a testbed for training and evaluating AI teams with distributed information, and distinguish failures to find evidence from failures to share it.
 authors:

@@ -7,7 +7,7 @@ pub:            "ICLR"
 pub_date:       "2027"
 venue_year:     "2027"
 topic:          "Artificial Intelligence"
-show_summary:   true
+show_mobile_cover: true
 abstract: >-
   We prove that fixed-precision softmax transformers can be doubly exponentially more succinct than finite automata.
 authors:

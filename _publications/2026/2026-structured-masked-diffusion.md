@@ -7,7 +7,7 @@ cover:          /assets/images/photos/structured-masked-diffusion.png
 pub:            "NeurIPS"
 pub_date:       "2026"
 topic:          "Artificial Intelligence, Wireless Communication"
-show_summary:   true
+show_mobile_cover: true
 abstract: >-
   CIDER uses masked diffusion to decode overlapping messages 8.2× to 167× faster than our optimized FFT-BP decoder in two-user tests on the same GPU.
 authors:

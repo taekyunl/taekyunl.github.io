@@ -7,7 +7,7 @@ pub:            "ICLR"
 pub_date:       "2027"
 venue_year:     "2027"
 topic:          "Artificial Intelligence"
-show_summary:   true
+show_mobile_cover: true
 abstract: >-
   We isolate the excess coding cost caused by receiver mismatch and introduce CalRCC to reduce it by calibrating predictions, uncertainty, and sampling times.
 authors:

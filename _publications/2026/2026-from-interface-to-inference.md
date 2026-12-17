@@ -8,7 +8,7 @@ pub:            "ICLR"
 pub_date:       "2027"
 venue_year:     "2027"
 topic:          "Artificial Intelligence"
-show_summary:   true
+show_mobile_cover: true
 abstract: >-
   We trace the gap between any-order prediction and inference in masked diffusion models to positional uncertainty and propose FlexMDM and LatentMDM to address it.
 authors:
