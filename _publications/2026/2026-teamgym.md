@@ -3,11 +3,13 @@ title:          "TeamGym: A Gym for Team Decision-Making by AI Agents with Distr
 date:           2026-10-27 00:00:00 +0000
 selected:       false
 cover:          /assets/images/photos/teamgym-overview.svg
-pub:            "ArXiv"
-pub_date:       "2026"
+pub:            "ICLR"
+pub_date:       "2027"
+venue_year:     "2027"
 topic:          "Artificial Intelligence"
+show_summary:   true
 abstract: >-
-  Evaluates and trains teams of language model agents with distributed information, isolating communication and retrieval gaps across legal, finance, medical, and software engineering tasks.
+  We introduce TeamGym, a testbed for training and evaluating AI teams with distributed information, and distinguish failures to find evidence from failures to share it.
 authors:
 - Chanwoo Park*
 - Jaywoong Jeong*
@@ -18,4 +20,5 @@ authors:
 - Asuman Ozdaglar
 links:
   Paper: https://arxiv.org/abs/2610.37571
+  OpenReview: https://openreview.net/forum?id=TRVP5LTMC9
 ---
